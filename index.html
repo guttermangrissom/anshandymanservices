@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <style>
+.top-info-bar{
+    background:#222;
+    color:white;
+    padding:10px;
+    font-family:Arial, sans-serif;
+    font-size:16px;
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+}
+</style>
+
+        <style>
+#texas-clock-box {
+  display: inline-block;
+  padding: 14px 20px;
+  border-radius: 12px;
+  background: #f3f3f3;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.clock-label {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+#texas-clock {
+  font-size: 28px;
+  font-weight: bold;
+  color: #111;
+}
+</style>
+        <link rel="stylesheet" href="css/styles.css">
+        <meta charset="utf-8">
+        <title>A-n-S Handyman Service</title>
+    </head>
+
+    <div class="top-info-bar">
+  <span id="texas-time">🕒 Texas Time: Loading...</span>
+  <span id="business-status">Checking hours...</span>
+  <span>📞 Call or Text: 214-608-4724</span>
+  <span>Serving Dallas & Hunt County</span>
+</div>
+
+<script>
+function updateTexasClock() {
+  const now = new Date();
+
+  const texasTime = now.toLocaleTimeString("en-US", {
+    timeZone: "America/Chicago",
+    hour: "numeric",
+    minute: "2-digit",
+    second: "2-digit",
+    hour12: true
+  });
+
+  document.getElementById("texas-clock").textContent = texasTime;
+}
+
+updateTexasClock();
+setInterval(updateTexasClock, 1000);
+</script>
+
+<script>
+function updateTexasTime() {
+
+  const now = new Date();
+
+  const texasTime = now.toLocaleTimeString("en-US", {
+    timeZone: "America/Chicago",
+    hour: "numeric",
+    minute: "2-digit",
+    hour12: true
+  });
+
+  document.getElementById("texas-time").textContent =
+    "🕒 Texas Time: " + texasTime;
+}
+
+updateTexasTime();
+setInterval(updateTexasTime,1000);
+</script>
+
+<script>
+
+function updateTexasInfo(){
+
+const now = new Date();
+
+const texasTime = now.toLocaleTimeString("en-US", {
+timeZone: "America/Chicago",
+hour: "numeric",
+minute: "2-digit",
+hour12: true
+});
+
+document.getElementById("texas-time").textContent =
+"🕒 Texas Time: " + texasTime;
+
+const texasHour = new Date(
+now.toLocaleString("en-US",{timeZone:"America/Chicago"})
+).getHours();
+
+/* BUSINESS HOURS */
+const openHour = 8;
+const closeHour = 20;
+
+const status = document.getElementById("business-status");
+
+if(texasHour >= openHour && texasHour < closeHour){
+
+status.textContent="🟢 OPEN NOW";
+status.className="open";
+
+}else{
+
+status.textContent="🔴 CLOSED";
+status.className="closed";
+
+}
+
+}
+
+updateTexasInfo();
+
+setInterval(updateTexasInfo,1000);
+
+</script>
+
+<script>
+function updateTexasInfo() {
+  const now = new Date();
+
+  const texasTime = now.toLocaleTimeString("en-US", {
+    timeZone: "America/Chicago",
+    hour: "numeric",
+    minute: "2-digit",
+    hour12: true
+  });
+
+  document.getElementById("texas-time").textContent =
+    "🕒 Texas Time: " + texasTime;
+
+  const texasHour = new Date(
+    now.toLocaleString("en-US", { timeZone: "America/Chicago" })
+  ).getHours();
+
+  const openHour = 8;
+  const closeHour = 20;
+
+  const status = document.getElementById("business-status");
+
+  if (texasHour >= openHour && texasHour < closeHour) {
+    status.textContent = "🟢 OPEN NOW";
+    status.className = "open";
+  } else {
+    status.textContent = "🔴 CLOSED";
+    status.className = "closed";
+  }
+}
+
+updateTexasInfo();
+setInterval(updateTexasInfo, 1000);
+</script>
+
+<meta name="google-site-verification" content="Z0KPRgV9ku53ZHGmyFwWS7kfIr3IbZDsU0vp--qWczA" />
+
+    <body>
+
+        <div class="top-info-bar">
+  <span id="texas-time">🕒 Texas Time: Loading...</span>
+  <span id="business-status">Checking hours...</span>
+  <a href="tel:2146084724" class="call-link">📞 Call or Text: 214-608-4724</a>
+  <span>Serving Dallas & Hunt County</span>
+</div>
+
+        <h1>A-n-S Handyman Service - Handyman & Repair Services Also Gutter Services in Greenville, Rockwall, and Dallas TX</h1>
+        <p>Reliable Handyman Services in Greenville, Rockwall, and Dallas Texas. We provide home repairs, property maintenance, and gutter cleaning services. Call or text 214-608-4724 for a free estimate.</p>
+
+        <a href="tel:2146084724" class="call-now-btn">📞 Call Now: 214-608-4724</a>
+        
+        <div class="top-info-bar">
+  <span id="texas-time">🕒 Texas Time: Loading...</span>
+  <span>📞 Call or Text: 214-608-4724</span>
+  <span>Serving Dallas & Hunt County</span>
+</div>
+
+<div class="top-info-bar">
+  <span id="texas-time">🕒 Texas Time: Loading...</span>
+  <span id="business-status">Checking hours...</span>
+  <span>📞 Call or Text: 214-608-4724</span>
+  <span>Serving Dallas & Hunt County</span>
+</div>
+
+        <body>
+
+<h1>A-n-S Handyman Service</h1>
+
+</body>
+
+        <link rel="stylesheet" href="../css/styles.css">
+
+        <nav>
+            <a href=""index.html">Home</a>
+            <a href=""services.html">Services</a>
+            <a href=""handyman-greenville-tx.html">Greenville</a>
+            <a href=""handyman-commerce-tx.html">Commerce</a>
+            <a href=""handyman-dallas-tx.html">Dallas</a>
+            <a href=""handyman-rockwall-tx.html">Rockwall</a>
+            <a href=""handyman-neylandville-tx.html">Neylandville</a>
+                <a href=""faq.html">FAQ</a>     
+        </nav>
+
+        <A class="call-btn" href="tel:2146084724">Call or Text 214-608-4724</a>
+
+    </header>
+
+    <main>
+
+        <section class="hero-banner">
+            <div class="hero-overlay"> 
+                <h2>Reliable Handyman & Gutter Services in North Texas</h2>
+                <p>Greenville, Commerce, Rockwall, Neylandville, Dallas, and surrounding areas</p>
+                <a class="hero-btn" href="tel:2146084724">Call or Text 214-608-4724</a>
+            </div>
+        </section>
+
+        <section class="hero">
+            <h2>Trusted Handyman & Gutter Services in North Texas</h2>
+
+            <p>
+               Serving Greenville, Commerce, Rockwall, Neylandville, and Dallas.
+               Repairs, gutter cleaning, installations, drywall, fencing, flooring, painting, and property maintenance.
+            </p>
+
+            <a class="hero-btn" href="tel:2146084724">Call or Text 214-608-4724</a>
+
+        <section>
+            
+            <h2> Our Services</h2>
+
+            <div class="services-grid">
+
+                <div class="card">
+                    <h3>Gutter Cleaning</h3>
+                    <p>Fast and dependable gutter cleaning for homes and rentals.</p>
+                </div>
+
+            </div> Class="Card"
+            <h3>Gutter Installation</h3>
+            <p>Professional gutter installation and replacement for residential and commercial properties.</p>
+        </div>
+
+        <div class="card">
+            <h3>Handyman Repairs</h3>
+            <p>General home repairs, maintenance, and improvements.</p>
+        </div>
+
+        <div class="card">
+            <h3>Property Maintenance</h3>
+            <p>Reliable property maintenance services for homeowners and landlords.</p>
+        </div>
+        
+        </section>
+
+    </main>
+
+        <ul>
+            <li>Plumbing</li>
+            <li>Electrical</li>
+            <li>Carpentry</li>
+            <li>Painting</li>
+            <li>General Repairs</li>
+            <li>Gutter Cleaning</li>
+        </ul>
+        <p>Contact us today for a free estimate!</p>
+</body>
+</html>
